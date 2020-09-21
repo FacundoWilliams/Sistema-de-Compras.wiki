@@ -2,4 +2,4 @@ Equipo!!!! A continuación dejo el link a la carpeta compartida donde podemos su
 
 https://drive.google.com/drive/folders/1W_XcmmrKj2dEcUi-gmpyttIeVBk-WREP?usp=sharing
 
-Les pido que completen con sus datos de cirriculum y participen.
+Les pido que completen con sus datos de currículum y participen.
